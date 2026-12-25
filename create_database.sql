@@ -1,0 +1,5 @@
+-- Run once in MySQL Workbench, mysql CLI, or phpMyAdmin if desired.
+-- Django migrate creates the application tables and their constraints.
+CREATE DATABASE IF NOT EXISTS prostuti_db
+    CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE prostuti_db;

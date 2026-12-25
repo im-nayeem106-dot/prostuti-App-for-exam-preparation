@@ -1,0 +1,7 @@
+{
+  "name": "prostuti_db",
+  "user": "root",
+  "password": "nayeem",
+  "host": "127.0.0.1",
+  "port": 3306
+}
